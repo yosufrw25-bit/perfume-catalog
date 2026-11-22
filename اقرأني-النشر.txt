@@ -1,0 +1,21 @@
+نشر صفحة الهبوط مجاناً (GitHub Pages)
+=====================================
+
+1) مرة واحدة على جهازك:
+   - ثبّت GitHub CLI: https://cli.github.com/
+   - في PowerShell: gh auth login
+   - أنشئ مستودعاً فارغاً على GitHub (public) مثل: perfume-catalog
+
+2) داخل مجلد landing:
+   - انسخ deploy-config.example.json إلى deploy-config.json
+   - اكتب: "github_repo": "اسمك/perfume-catalog"
+
+3) من برنامج السحب:
+   - «إرسال إلى المتجر» يحدّث landing/catalog.json من مخزن المسحوبات
+   - «نشر صفحة الهبوط» يرفع مجلد landing إلى GitHub Pages
+
+4) محلياً بدون إنترنت:
+   - شغّل: python run_landing.py
+   - يفتح: http://127.0.0.1:8766/
+
+واتساب الطلبات: +966551278921 (في site-config.json)

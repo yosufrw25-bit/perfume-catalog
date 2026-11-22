@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
+  <rect width="400" height="280" fill="#141820"/>
+  <path d="M200 40 L250 95 L245 250 L155 250 L150 95 Z" fill="#101010"/>
+  <text x="200" y="265" text-anchor="middle" fill="#c9d4e3" font-family="Segoe UI, Arial" font-size="14">عباية سوداء</text>
+</svg>

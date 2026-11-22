@@ -1,0 +1,873 @@
+{
+  "updated_at": "2026-11-22T17:42:41.964896+00:00",
+  "whatsapp": "966551278921",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "عبايات",
+      "products": [
+        {
+          "sku": "ABY-ITEM-10",
+          "name": "عباية بنفسجية فاخرة",
+          "price": 499.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "ABY-ITEM-7",
+          "name": "عباية مطرزة ذهبية",
+          "price": 459.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "ABY-ITEM-2",
+          "name": "عباية سوداء كلاسيك",
+          "price": 289.0,
+          "currency": "SAR",
+          "color": "أسود",
+          "sizes": "S,M,L,XL",
+          "specs": "قماش فاخر - كلوش",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "ABY-ITEM-8",
+          "name": "عباية كريمية يومية",
+          "price": 219.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "ABY-ITEM-9",
+          "name": "عباية رمادية مفتوحة",
+          "price": 349.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "title": "عطوووور",
+      "products": [
+        {
+          "sku": "ITEM-ABOMINABLEHOODIE",
+          "name": "Abominable Hoodie",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ABOMINABLEHOODIE/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/abominable-hoodie/"
+        },
+        {
+          "sku": "ITEM-ADRIENNETREKJACK",
+          "name": "Adrienne Trek Jacket",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ADRIENNETREKJACK/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/adrienne-trek-jacket/"
+        },
+        {
+          "sku": "ITEM-AEONCAPRI",
+          "name": "Aeon Capri",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AEONCAPRI/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/aeon-capri/"
+        },
+        {
+          "sku": "ITEM-AERODAILYFITNESS",
+          "name": "Aero Daily Fitness Tee",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AERODAILYFITNESS/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/aero-daily-fitness-tee/"
+        },
+        {
+          "sku": "ITEM-AETHERGYMPANT",
+          "name": "Aether Gym Pant",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AETHERGYMPANT/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/aether-gym-pant/"
+        },
+        {
+          "sku": "ITEM-AFFIRMWATERBOTTL",
+          "name": "Affirm Water Bottle",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AFFIRMWATERBOTTL/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/affirm-water-bottle/"
+        },
+        {
+          "sku": "ITEM-AFFIRMWATERBOTTL-19",
+          "name": "Affirm Water Bottle",
+          "price": 0.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AFFIRMWATERBOTTL-19/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/?add-to-cart=2765"
+        },
+        {
+          "sku": "ITEM-AIMANALOGWATCH",
+          "name": "Aim Analog Watch",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AIMANALOGWATCH/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/aim-analog-watch/"
+        },
+        {
+          "sku": "ITEM-AIMANALOGWATCH-20",
+          "name": "Aim Analog Watch",
+          "price": 0.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AIMANALOGWATCH-20/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/?add-to-cart=2740"
+        },
+        {
+          "sku": "ITEM-AJAXFULLZIPSWEAT",
+          "name": "Ajax Full-Zip Sweatshirt",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AJAXFULLZIPSWEAT/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/ajax-full-zip-sweatshirt/"
+        },
+        {
+          "sku": "ITEM-ANARUNNINGSHORT",
+          "name": "Ana Running Short",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ANARUNNINGSHORT/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/ana-running-short/"
+        },
+        {
+          "sku": "ITEM-ANGELLIGHTRUNNIN",
+          "name": "Angel Light Running Short",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ANGELLIGHTRUNNIN/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/angel-light-running-short/"
+        },
+        {
+          "sku": "ITEM-ANTONIARACERTANK",
+          "name": "Antonia Racer Tank",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ANTONIARACERTANK/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/antonia-racer-tank/"
+        },
+        {
+          "sku": "ITEM-APOLLORUNNINGSHO",
+          "name": "Apollo Running Short",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-APOLLORUNNINGSHO/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/apollo-running-short/"
+        },
+        {
+          "sku": "ITEM-ARCADIOGYMSHORT",
+          "name": "Arcadio Gym Short",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ARCADIOGYMSHORT/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/arcadio-gym-short/"
+        },
+        {
+          "sku": "ITEM-ARGUSALLWEATHERT",
+          "name": "Argus All-Weather Tank",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ARGUSALLWEATHERT/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/argus-all-weather-tank/"
+        },
+        {
+          "sku": "ITEM-ARIELROLLSLEEVES",
+          "name": "Ariel Roll Sleeve Sweatshirt",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ARIELROLLSLEEVES/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/ariel-roll-sleeve-sweatshirt/"
+        },
+        {
+          "sku": "ITEM-ARTEMISRUNNINGSH",
+          "name": "Artemis Running Short",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ARTEMISRUNNINGSH/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/artemis-running-short/"
+        },
+        {
+          "sku": "ITEM-ECOMMERCETESTSIT",
+          "name": "Ecommerce Test Site to Learn Web Scraping",
+          "price": 0.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://www.scrapingcourse.com/ecommerce"
+        },
+        {
+          "sku": "ITEM-HOME",
+          "name": "Home",
+          "price": 0.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "ITEM-SEARCHFOR",
+          "name": "Search for:",
+          "price": 0.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "title": "كتب",
+      "products": [
+        {
+          "sku": "ABY-ITEM-10",
+          "name": "عباية بنفسجية فاخرة",
+          "price": 499.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "ABY-ITEM-2",
+          "name": "عباية سوداء كلاسيك",
+          "price": 289.0,
+          "currency": "SAR",
+          "color": "أسود",
+          "sizes": "S,M,L,XL",
+          "specs": "قماش فاخر - كلوش",
+          "image": "media/ABY-ITEM-2/image.svg",
+          "source_url": ""
+        },
+        {
+          "sku": "ABY-ITEM-7",
+          "name": "عباية مطرزة ذهبية",
+          "price": 459.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "ABY-ITEM-8",
+          "name": "عباية كريمية يومية",
+          "price": 219.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "ABY-ITEM-9",
+          "name": "عباية رمادية مفتوحة",
+          "price": 349.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "KTB-ALIGHTINTHEATTIC",
+          "name": "A Light in the Attic",
+          "price": 51.77,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/KTB-ALIGHTINTHEATTIC/image.jpg",
+          "source_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+        },
+        {
+          "sku": "KTB-INSTOCK",
+          "name": "In stock",
+          "price": 51.77,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "KTB-IT39SONLYTHEHIMA",
+          "name": "It&#39;s Only the Himalayas",
+          "price": 45.17,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html"
+        },
+        {
+          "sku": "KTB-LIBERTARIANISMFO",
+          "name": "Libertarianism for Beginners",
+          "price": 51.33,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/libertarianism-for-beginners_982/index.html"
+        },
+        {
+          "sku": "KTB-MESAERIONTHEBEST",
+          "name": "Mesaerion: The Best Science Fiction Stories 1800-1849",
+          "price": 37.59,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/mesaerion-the-best-science-fiction-stories-1800-1849_983/index.html"
+        },
+        {
+          "sku": "KTB-OLIO",
+          "name": "Olio",
+          "price": 23.88,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/olio_984/index.html"
+        },
+        {
+          "sku": "KTB-OURBANDCOULDBEYO",
+          "name": "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",
+          "price": 57.25,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/our-band-could-be-your-life-scenes-from-the-american-indie-underground-1981-1991_985/index.html"
+        },
+        {
+          "sku": "KTB-RIPITUPANDSTARTA",
+          "name": "Rip it Up and Start Again",
+          "price": 35.02,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/rip-it-up-and-start-again_986/index.html"
+        },
+        {
+          "sku": "KTB-SAPIENSABRIEFHIS",
+          "name": "Sapiens: A Brief History of Humankind",
+          "price": 54.23,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html"
+        },
+        {
+          "sku": "KTB-SCOTTPILGRIM39SP",
+          "name": "Scott Pilgrim&#39;s Precious Little Life (Scott Pilgrim #1)",
+          "price": 52.29,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/scott-pilgrims-precious-little-life-scott-pilgrim-1_987/index.html"
+        },
+        {
+          "sku": "KTB-SETMEFREE",
+          "name": "Set Me Free",
+          "price": 17.46,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/set-me-free_988/index.html"
+        },
+        {
+          "sku": "KTB-SHAKESPEARE39SSO",
+          "name": "Shakespeare&#39;s Sonnets",
+          "price": 20.66,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html"
+        },
+        {
+          "sku": "KTB-SHARPOBJECTS",
+          "name": "Sharp Objects",
+          "price": 47.82,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html"
+        },
+        {
+          "sku": "KTB-SOUMISSION",
+          "name": "Soumission",
+          "price": 50.1,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/soumission_998/index.html"
+        },
+        {
+          "sku": "KTB-STARVINGHEARTSTR",
+          "name": "Starving Hearts (Triangular Trade Trilogy, #1)",
+          "price": 13.99,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/starving-hearts-triangular-trade-trilogy-1_990/index.html"
+        },
+        {
+          "sku": "KTB-THEBLACKMARIA",
+          "name": "The Black Maria",
+          "price": 52.15,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html"
+        },
+        {
+          "sku": "KTB-THEBOYSINTHEBOAT",
+          "name": "The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics",
+          "price": 22.6,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/the-boys-in-the-boat-nine-americans-and-their-epic-quest-for-gold-at-the-1936-berlin-olympics_992/index.html"
+        },
+        {
+          "sku": "KTB-THECOMINGWOMANAN",
+          "name": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+          "price": 17.93,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/the-coming-woman-a-novel-based-on-the-life-of-the-infamous-feminist-victoria-woodhull_993/index.html"
+        },
+        {
+          "sku": "KTB-THEDIRTYLITTLESE",
+          "name": "The Dirty Little Secrets of Getting Your Dream Job",
+          "price": 33.34,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html"
+        },
+        {
+          "sku": "KTB-THEREQUIEMRED",
+          "name": "The Requiem Red",
+          "price": 22.65,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://books.toscrape.com/catalogue/the-requiem-red_995/index.html"
+        },
+        {
+          "sku": "KTB-TIPPINGTHEVELVET",
+          "name": "Tipping the Velvet",
+          "price": 53.74,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/KTB-TIPPINGTHEVELVET/image.jpg",
+          "source_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "title": "ملابس",
+      "products": [
+        {
+          "sku": "ITEM-ABOMINABLEHOODIE",
+          "name": "Abominable Hoodie",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ABOMINABLEHOODIE/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/abominable-hoodie/"
+        },
+        {
+          "sku": "ITEM-ADRIENNETREKJACK",
+          "name": "Adrienne Trek Jacket",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ADRIENNETREKJACK/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/adrienne-trek-jacket/"
+        },
+        {
+          "sku": "ITEM-AEONCAPRI",
+          "name": "Aeon Capri",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AEONCAPRI/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/aeon-capri/"
+        },
+        {
+          "sku": "ITEM-AERODAILYFITNESS",
+          "name": "Aero Daily Fitness Tee",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AERODAILYFITNESS/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/aero-daily-fitness-tee/"
+        },
+        {
+          "sku": "ITEM-AETHERGYMPANT",
+          "name": "Aether Gym Pant",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AETHERGYMPANT/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/aether-gym-pant/"
+        },
+        {
+          "sku": "ITEM-AFFIRMWATERBOTTL",
+          "name": "Affirm Water Bottle",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AFFIRMWATERBOTTL/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/affirm-water-bottle/"
+        },
+        {
+          "sku": "ITEM-AFFIRMWATERBOTTL-19",
+          "name": "Affirm Water Bottle",
+          "price": 0.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AFFIRMWATERBOTTL-19/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/?add-to-cart=2765"
+        },
+        {
+          "sku": "ITEM-AIMANALOGWATCH",
+          "name": "Aim Analog Watch",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AIMANALOGWATCH/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/aim-analog-watch/"
+        },
+        {
+          "sku": "ITEM-AIMANALOGWATCH-20",
+          "name": "Aim Analog Watch",
+          "price": 0.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AIMANALOGWATCH-20/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/?add-to-cart=2740"
+        },
+        {
+          "sku": "ITEM-AJAXFULLZIPSWEAT",
+          "name": "Ajax Full-Zip Sweatshirt",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-AJAXFULLZIPSWEAT/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/ajax-full-zip-sweatshirt/"
+        },
+        {
+          "sku": "ITEM-ANARUNNINGSHORT",
+          "name": "Ana Running Short",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ANARUNNINGSHORT/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/ana-running-short/"
+        },
+        {
+          "sku": "ITEM-ANGELLIGHTRUNNIN",
+          "name": "Angel Light Running Short",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ANGELLIGHTRUNNIN/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/angel-light-running-short/"
+        },
+        {
+          "sku": "ITEM-ANTONIARACERTANK",
+          "name": "Antonia Racer Tank",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ANTONIARACERTANK/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/antonia-racer-tank/"
+        },
+        {
+          "sku": "ITEM-APOLLORUNNINGSHO",
+          "name": "Apollo Running Short",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-APOLLORUNNINGSHO/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/apollo-running-short/"
+        },
+        {
+          "sku": "ITEM-ARCADIOGYMSHORT",
+          "name": "Arcadio Gym Short",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ARCADIOGYMSHORT/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/arcadio-gym-short/"
+        },
+        {
+          "sku": "ITEM-ARGUSALLWEATHERT",
+          "name": "Argus All-Weather Tank",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ARGUSALLWEATHERT/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/argus-all-weather-tank/"
+        },
+        {
+          "sku": "ITEM-ARIELROLLSLEEVES",
+          "name": "Ariel Roll Sleeve Sweatshirt",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ARIELROLLSLEEVES/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/ariel-roll-sleeve-sweatshirt/"
+        },
+        {
+          "sku": "ITEM-ARTEMISRUNNINGSH",
+          "name": "Artemis Running Short",
+          "price": 36.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "media/ITEM-ARTEMISRUNNINGSH/image.jpg",
+          "source_url": "https://www.scrapingcourse.com/ecommerce/product/artemis-running-short/"
+        },
+        {
+          "sku": "ITEM-ECOMMERCETESTSIT",
+          "name": "Ecommerce Test Site to Learn Web Scraping",
+          "price": 0.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": "https://www.scrapingcourse.com/ecommerce"
+        },
+        {
+          "sku": "ITEM-HOME",
+          "name": "Home",
+          "price": 0.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "ITEM-SEARCHFOR",
+          "name": "Search for:",
+          "price": 0.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "title": "ملابس وازياء",
+      "products": [
+        {
+          "sku": "ITEM-ITEM",
+          "name": "فستان سهرة نجمة",
+          "price": 349.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "ITEM-ITEM-3",
+          "name": "بلوزة كتان بيضاء",
+          "price": 129.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        },
+        {
+          "sku": "ITEM-ITEM-4",
+          "name": "جاكيت ألوان باستيل",
+          "price": 199.0,
+          "currency": "SAR",
+          "color": "",
+          "sizes": "",
+          "specs": "",
+          "image": "",
+          "source_url": ""
+        }
+      ]
+    }
+  ],
+  "product_count": 76
+}
