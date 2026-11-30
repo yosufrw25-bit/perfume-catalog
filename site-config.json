@@ -1,5 +1,43 @@
 {
   "whatsapp": "966551278921",
   "store_title": "متجر العطور والكتالوج",
-  "updated_at": "2026-11-22T17:42:41.964896+00:00"
+  "updated_at": "2026-11-30T11:31:33.685857+00:00",
+  "navigation": [
+    {
+      "id": "sec-cat-23cb11721a",
+      "title": "اختبار",
+      "slug": "cat-23cb11721a"
+    },
+    {
+      "id": "sec-cat-5479e9d218",
+      "title": "عبايات",
+      "slug": "cat-5479e9d218"
+    },
+    {
+      "id": "sec-cat-efbc78c239",
+      "title": "عطوووور",
+      "slug": "cat-efbc78c239"
+    },
+    {
+      "id": "sec-cat-908b9e887a",
+      "title": "كتب",
+      "slug": "cat-908b9e887a"
+    },
+    {
+      "id": "sec-cat-9a89d30b14",
+      "title": "معطروات",
+      "slug": "cat-9a89d30b14"
+    },
+    {
+      "id": "sec-cat-fff2282efd",
+      "title": "ملابس",
+      "slug": "cat-fff2282efd"
+    },
+    {
+      "id": "sec-cat-c018f15c42",
+      "title": "ملابس وازياء",
+      "slug": "cat-c018f15c42"
+    }
+  ],
+  "sections_count": 7
 }

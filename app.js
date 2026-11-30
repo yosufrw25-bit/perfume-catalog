@@ -50,10 +50,31 @@ function metaLine(product) {
   return parts.join(" • ");
 }
 
+function resolveSectionFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+  const q = (params.get("section") || params.get("q") || "").trim();
+  if (q) {
+    const byTitle = catalog.sections.find(
+      (s) => s.title === q || (s.slug && s.slug === q)
+    );
+    if (byTitle) return byTitle.id;
+    const byId = catalog.sections.find((s) => s.id === q);
+    if (byId) return byId.id;
+  }
+  const hash = (window.location.hash || "").replace(/^#/, "").trim();
+  if (hash) {
+    const hit = catalog.sections.find((s) => s.id === hash || s.slug === hash);
+    if (hit) return hit.id;
+  }
+  return null;
+}
+
 function renderTabs() {
   const nav = document.getElementById("section-tabs");
   nav.innerHTML = "";
   if (!catalog.sections.length) return;
+  const fromUrl = resolveSectionFromUrl();
+  if (fromUrl) activeSectionId = fromUrl;
   if (!activeSectionId) activeSectionId = catalog.sections[0].id;
 
   catalog.sections.forEach((section) => {
