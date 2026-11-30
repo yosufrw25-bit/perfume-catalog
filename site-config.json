@@ -1,12 +1,17 @@
 {
   "whatsapp": "966551278921",
   "store_title": "متجر العطور والكتالوج",
-  "updated_at": "2026-11-30T11:37:40.758602+00:00",
+  "updated_at": "2026-11-30T11:40:19.818715+00:00",
   "navigation": [
     {
       "id": "sec-cat-23cb11721a",
       "title": "اختبار",
       "slug": "cat-23cb11721a"
+    },
+    {
+      "id": "sec-cat-1785948751",
+      "title": "عام",
+      "slug": "cat-1785948751"
     },
     {
       "id": "sec-cat-5479e9d218",
@@ -44,5 +49,5 @@
       "slug": "cat-c018f15c42"
     }
   ],
-  "sections_count": 8
+  "sections_count": 9
 }
